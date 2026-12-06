@@ -1,0 +1,687 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MercadoLearn | Aprende Mercadotecnia</title>
+
+<style>
+:root {
+  --azul: #172554;
+  --azul2: #2563a6;
+  --turquesa: #60d5e8;
+  --fondo: #f3f7fc;
+  --blanco: #ffffff;
+  --texto: #243047;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+}
+header {
+  background: var(--azul);
+  color: white;
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 25px; font-weight: bold; }
+nav { display: flex; flex-wrap: wrap; gap: 8px; }
+nav button {
+  background: transparent;
+  color: white;
+  border: 0;
+  padding: 10px 12px;
+  cursor: pointer;
+  border-radius: 7px;
+  font-size: 14px;
+}
+nav button:hover, nav button.activo { background: var(--azul2); }
+main { width: 90%; max-width: 1100px; margin: 30px auto; }
+.pagina { display: none; }
+.pagina.activa { display: block; }
+.hero {
+  background: linear-gradient(120deg, var(--azul), var(--azul2));
+  color: white;
+  padding: 65px 30px;
+  border-radius: 18px;
+  text-align: center;
+}
+.hero h1 { font-size: 38px; margin-top: 0; }
+.hero p { font-size: 18px; line-height: 1.6; }
+h2 { color: var(--azul); }
+h3 { color: var(--azul2); }
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin: 25px 0;
+}
+.tarjeta, .bloque {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,.07);
+}
+.tarjeta p, .bloque p { line-height: 1.6; }
+.boton {
+  background: var(--azul2);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 17px;
+  cursor: pointer;
+  margin: 5px 3px;
+}
+.boton:hover { background: var(--azul); }
+.boton-secundario {
+  background: #e5f5fa;
+  color: var(--azul);
+  border: 1px solid #b7e8f1;
+}
+input {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  margin: 9px 0 15px;
+  font-size: 15px;
+}
+label { font-weight: bold; }
+.estado {
+  padding: 12px;
+  background: #eaf5ff;
+  border-radius: 8px;
+  margin: 12px 0;
+  line-height: 1.5;
+}
+.tema {
+  background: white;
+  padding: 15px;
+  border-radius: 9px;
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.tema span { font-weight: bold; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  margin: 20px 0;
+}
+th, td {
+  padding: 13px;
+  border: 1px solid #dbe3ed;
+  text-align: left;
+}
+th { background: var(--azul); color: white; }
+footer {
+  background: var(--azul);
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 50px;
+}
+small { color: #64748b; }
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero h1 { font-size: 29px; }
+  main { width: 94%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MercadoLearn</div>
+  <nav>
+    <button class="activo" data-pagina="inicio">Inicio</button>
+    <button data-pagina="nosotros">Nosotros</button>
+    <button data-pagina="aprende">Aprende</button>
+    <button data-pagina="estrategias">Estrategias</button>
+    <button data-pagina="oportunidades">Oportunidades</button>
+    <button data-pagina="favoritos">Mis favoritos</button>
+  </nav>
+</header>
+
+<main>
+
+<!-- INICIO -->
+<section id="inicio" class="pagina activa">
+  <div class="hero">
+    <h1>Aprende mercadotecnia de una manera sencilla</h1>
+    <p>Conoce conceptos, estrategias y oportunidades para entender cómo funcionan los negocios y cómo pueden llegar a más clientes.</p>
+    <button class="boton" data-ir="aprende">Comenzar a aprender</button>
+  </div>
+
+  <h2>Bienvenido a MercadoLearn</h2>
+  <p>Este sitio está diseñado para aprender sobre mercadotecnia de forma fácil, con información organizada y ejemplos que ayudan a comprender mejor los temas.</p>
+
+  <div class="contenedor">
+    <div class="tarjeta">
+      <h3>Aprende</h3>
+      <p>Conoce los conceptos básicos de la mercadotecnia y sus principales elementos.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Descubre estrategias</h3>
+      <p>Identifica diferentes formas de promocionar productos y servicios.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Encuentra oportunidades</h3>
+      <p>Explora cómo la mercadotecnia puede ayudar al crecimiento de un negocio.</p>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h2>Nueva función: Mis favoritos</h2>
+    <p>Ahora puedes crear una cuenta, iniciar sesión y guardar los temas de mercadotecnia que más te interesen para consultarlos después.</p>
+    <button class="boton" data-ir="favoritos">Conocer la función</button>
+  </div>
+</section>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="pagina">
+  <h2>Nosotros</h2>
+  <div class="bloque">
+    <h3>¿Quiénes somos?</h3>
+    <p>MercadoLearn es un proyecto educativo creado para compartir información sobre mercadotecnia. Buscamos que los estudiantes puedan aprender conceptos importantes de una forma clara, sencilla y organizada.</p>
+  </div>
+  <div class="contenedor">
+    <div class="tarjeta">
+      <h3>Misión</h3>
+      <p>Ofrecer información sencilla y útil sobre mercadotecnia para ayudar a los estudiantes a comprender sus conceptos y aplicaciones.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Visión</h3>
+      <p>Ser un sitio educativo que facilite el aprendizaje de la mercadotecnia y motive a las personas a conocer más sobre los negocios.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APRENDE -->
+<section id="aprende" class="pagina">
+  <h2>Aprende mercadotecnia</h2>
+  <div class="bloque">
+    <h3>¿Qué es la mercadotecnia?</h3>
+    <p>La mercadotecnia es el conjunto de actividades que ayudan a conocer las necesidades de los consumidores, ofrecer productos o servicios y comunicar sus beneficios para atraer clientes.</p>
+  </div>
+
+  <h2>Las 4P del marketing</h2>
+  <div class="contenedor">
+    <div class="tarjeta">
+      <h3>Producto</h3>
+      <p>Es el artículo o servicio que una empresa ofrece para satisfacer una necesidad del consumidor.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Precio</h3>
+      <p>Es la cantidad de dinero que el cliente debe pagar para adquirir un producto o servicio.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Plaza</h3>
+      <p>Es el lugar o medio por el cual el producto llega hasta el consumidor.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Promoción</h3>
+      <p>Son las actividades que utiliza una empresa para dar a conocer sus productos y motivar su compra.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ESTRATEGIAS -->
+<section id="estrategias" class="pagina">
+  <h2>Estrategias de mercadotecnia</h2>
+  <p>Las estrategias ayudan a las empresas a llegar a sus clientes, dar a conocer sus productos y mejorar sus ventas.</p>
+
+  <div class="contenedor">
+    <div class="tarjeta">
+      <h3>Marketing digital</h3>
+      <p>Utiliza internet, redes sociales y páginas web para promocionar productos y comunicarse con los clientes.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Publicidad</h3>
+      <p>Consiste en comunicar mensajes para dar a conocer una marca, producto o servicio.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Promociones</h3>
+      <p>Incluyen descuentos, ofertas y beneficios especiales para motivar a los consumidores.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Investigación de mercado</h3>
+      <p>Permite conocer las necesidades, gustos y preferencias de los consumidores.</p>
+    </div>
+  </div>
+</section>
+
+<!-- OPORTUNIDADES -->
+<section id="oportunidades" class="pagina">
+  <h2>Oportunidades en la mercadotecnia</h2>
+  <p>La mercadotecnia ofrece diferentes áreas en las que las personas pueden desarrollar habilidades y trabajar.</p>
+
+  <div class="contenedor">
+    <div class="tarjeta">
+      <h3>Marketing digital</h3>
+      <p>Crear contenido, administrar redes sociales y desarrollar campañas en internet.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Publicidad</h3>
+      <p>Diseñar anuncios y mensajes para comunicar los beneficios de una marca.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Ventas</h3>
+      <p>Conocer a los clientes, presentar productos y ayudar a concretar ventas.</p>
+    </div>
+    <div class="tarjeta">
+      <h3>Investigación de mercados</h3>
+      <p>Analizar información para conocer el comportamiento de los consumidores.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAVORITOS -->
+<section id="favoritos" class="pagina">
+  <h2>Mis favoritos</h2>
+  <p>Crea una cuenta o inicia sesión para guardar tus temas favoritos de mercadotecnia.</p>
+
+  <div class="bloque">
+    <div id="zonaSesion">
+      <h3>Crear cuenta o iniciar sesión</h3>
+
+      <label for="correo">Correo electrónico</label>
+      <input id="correo" type="email" placeholder="tu correo electrónico" autocomplete="email">
+
+      <label for="contrasena">Contraseña</label>
+      <input id="contrasena" type="password" placeholder="Tu contraseña" autocomplete="current-password">
+
+      <button class="boton" id="crearCuenta">Crear cuenta</button>
+      <button class="boton boton-secundario" id="iniciarSesion">Iniciar sesión</button>
+
+      <div id="mensajeAuth" class="estado" role="status">
+        Ingresa tu correo y contraseña para continuar.
+      </div>
+    </div>
+
+    <div id="zonaUsuario" hidden>
+      <h3>Tu cuenta</h3>
+      <p>Sesión iniciada con: <strong id="correoUsuario"></strong></p>
+      <button class="boton" id="cerrarSesion">Cerrar sesión</button>
+      <div id="mensajeUsuario" class="estado" role="status"></div>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>Selecciona tus temas favoritos</h3>
+    <p>Cuando hayas iniciado sesión, podrás guardar o quitar temas de tu lista.</p>
+    <div id="listaTemas"></div>
+  </div>
+
+  <div class="bloque">
+    <h3>Mis temas guardados</h3>
+    <div id="listaFavoritos">
+      <p>Inicia sesión para consultar tus favoritos.</p>
+    </div>
+  </div>
+
+  <div class="bloque">
+    <h3>¿Cómo funcionará?</h3>
+    <p><strong>1. Crea tu cuenta:</strong> registra tu correo electrónico y una contraseña.</p>
+    <p><strong>2. Elige tus temas:</strong> selecciona los contenidos que más te interesen.</p>
+    <p><strong>3. Consulta tus favoritos:</strong> inicia sesión para ver los temas que guardaste.</p>
+  </div>
+
+  <div class="bloque">
+    <h3>Datos que necesitaría la función</h3>
+    <table>
+      <thead>
+        <tr><th>Dato</th><th>¿Para qué se utiliza?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Correo electrónico</td><td>Identificar la cuenta del usuario.</td></tr>
+        <tr><td>Contraseña</td><td>Permitir el acceso seguro a la cuenta. La administra Supabase Auth.</td></tr>
+        <tr><td>Temas favoritos</td><td>Guardar los temas que el usuario desea consultar.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="bloque">
+    <h3>¿Por qué elegimos esta función?</h3>
+    <p>Elegimos agregar una sección de favoritos porque permite que cada usuario guarde los temas que más le interesan. Así, la página es más útil y cada persona puede organizar su aprendizaje.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h3 style="color:white">MercadoLearn</h3>
+  <p>Proyecto de Programación B5B | Tercer parcial</p>
+</footer>
+
+<!-- Supabase -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+/* CONFIGURACIÓN DE SUPABASE */
+const SUPABASE_URL = "https://zynsgolzyboifkvjhezg.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_Wz4Q9QYRk6OxLvCpbz7sRw_D_Ktzz3Q";
+
+let supabaseClient = null;
+let usuarioActual = null;
+let favoritos = [];
+
+const temas = [
+  "Marketing digital",
+  "Publicidad",
+  "Investigación de mercados",
+  "Comportamiento del consumidor",
+  "Estrategias de ventas",
+  "Las 4P del marketing"
+];
+
+/* NAVEGACIÓN ENTRE SECCIONES */
+function mostrarPagina(nombre) {
+  document.querySelectorAll(".pagina").forEach(pagina => {
+    pagina.classList.remove("activa");
+  });
+
+  document.querySelectorAll("nav button").forEach(boton => {
+    boton.classList.remove("activo");
+  });
+
+  const pagina = document.getElementById(nombre);
+  if (pagina) pagina.classList.add("activa");
+
+  const botonNav = document.querySelector('nav button[data-pagina="' + nombre + '"]');
+  if (botonNav) botonNav.classList.add("activo");
+
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelectorAll("nav button[data-pagina]").forEach(boton => {
+  boton.addEventListener("click", () => mostrarPagina(boton.dataset.pagina));
+});
+
+document.querySelectorAll("[data-ir]").forEach(boton => {
+  boton.addEventListener("click", () => mostrarPagina(boton.dataset.ir));
+});
+
+/* MENSAJES */
+function mensajeAuth(texto) {
+  document.getElementById("mensajeAuth").textContent = texto;
+}
+
+function mensajeUsuario(texto) {
+  document.getElementById("mensajeUsuario").textContent = texto;
+}
+
+/* MOSTRAR TEMAS */
+function dibujarTemas() {
+  const contenedor = document.getElementById("listaTemas");
+  contenedor.innerHTML = "";
+
+  temas.forEach(tema => {
+    const guardado = favoritos.includes(tema);
+    const fila = document.createElement("div");
+    fila.className = "tema";
+
+    const nombre = document.createElement("span");
+    nombre.textContent = tema;
+
+    const boton = document.createElement("button");
+    boton.className = "boton";
+    boton.textContent = guardado ? "Quitar de favoritos" : "Agregar a favoritos";
+    boton.disabled = !usuarioActual;
+    boton.addEventListener("click", () => cambiarFavorito(tema));
+
+    fila.appendChild(nombre);
+    fila.appendChild(boton);
+    contenedor.appendChild(fila);
+  });
+}
+
+/* MOSTRAR FAVORITOS GUARDADOS */
+function dibujarFavoritos() {
+  const contenedor = document.getElementById("listaFavoritos");
+  contenedor.innerHTML = "";
+
+  if (!usuarioActual) {
+    contenedor.textContent = "Inicia sesión para consultar tus favoritos.";
+    return;
+  }
+
+  if (favoritos.length === 0) {
+    contenedor.textContent = "Todavía no tienes temas guardados.";
+    return;
+  }
+
+  favoritos.forEach(tema => {
+    const fila = document.createElement("div");
+    fila.className = "tema";
+
+    const nombre = document.createElement("span");
+    nombre.textContent = tema;
+
+    const boton = document.createElement("button");
+    boton.className = "boton boton-secundario";
+    boton.textContent = "Quitar";
+    boton.addEventListener("click", () => cambiarFavorito(tema));
+
+    fila.appendChild(nombre);
+    fila.appendChild(boton);
+    contenedor.appendChild(fila);
+  });
+}
+
+/* ACTUALIZAR INTERFAZ DE SESIÓN */
+function actualizarInterfaz() {
+  document.getElementById("zonaSesion").hidden = !!usuarioActual;
+  document.getElementById("zonaUsuario").hidden = !usuarioActual;
+
+  if (usuarioActual) {
+    document.getElementById("correoUsuario").textContent = usuarioActual.email || "";
+  }
+
+  dibujarTemas();
+  dibujarFavoritos();
+}
+
+/* CARGAR FAVORITOS DE SUPABASE */
+async function cargarFavoritos() {
+  if (!usuarioActual) {
+    favoritos = [];
+    actualizarInterfaz();
+    return;
+  }
+
+  const { data, error } = await supabaseClient
+    .from("favoritos")
+    .select("tema")
+    .eq("user_id", usuarioActual.id)
+    .order("created_at", { ascending: true });
+
+  if (error) {
+    mensajeUsuario("No se pudieron cargar los favoritos: " + error.message);
+    return;
+  }
+
+  favoritos = data.map(registro => registro.tema);
+  actualizarInterfaz();
+}
+
+/* AGREGAR O QUITAR FAVORITOS */
+async function cambiarFavorito(tema) {
+  if (!usuarioActual) {
+    mensajeAuth("Primero debes iniciar sesión.");
+    return;
+  }
+
+  if (favoritos.includes(tema)) {
+    const { error } = await supabaseClient
+      .from("favoritos")
+      .delete()
+      .eq("user_id", usuarioActual.id)
+      .eq("tema", tema);
+
+    if (error) {
+      mensajeUsuario("No se pudo quitar el favorito: " + error.message);
+      return;
+    }
+
+    favoritos = favoritos.filter(item => item !== tema);
+    mensajeUsuario("Tema eliminado de tus favoritos.");
+  } else {
+    const { error } = await supabaseClient
+      .from("favoritos")
+      .insert({
+        user_id: usuarioActual.id,
+        tema: tema
+      });
+
+    if (error) {
+      mensajeUsuario("No se pudo guardar el favorito: " + error.message);
+      return;
+    }
+
+    favoritos.push(tema);
+    mensajeUsuario("Tema agregado a tus favoritos.");
+  }
+
+  actualizarInterfaz();
+}
+
+/* CREAR CUENTA */
+document.getElementById("crearCuenta").addEventListener("click", async () => {
+  const email = document.getElementById("correo").value.trim();
+  const password = document.getElementById("contrasena").value;
+
+  if (!email || !password) {
+    mensajeAuth("Escribe tu correo y contraseña.");
+    return;
+  }
+
+  if (password.length < 6) {
+    mensajeAuth("La contraseña debe tener al menos 6 caracteres.");
+    return;
+  }
+
+  mensajeAuth("Creando tu cuenta...");
+
+  const { data, error } = await supabaseClient.auth.signUp({
+    email: email,
+    password: password
+  });
+
+  if (error) {
+    mensajeAuth("No se pudo crear la cuenta: " + error.message);
+    return;
+  }
+
+  if (data.session) {
+    usuarioActual = data.session.user;
+    await cargarFavoritos();
+    mensajeUsuario("Tu cuenta se creó correctamente.");
+  } else {
+    mensajeAuth("Cuenta creada. Revisa tu correo para confirmar el registro y después inicia sesión.");
+  }
+});
+
+/* INICIAR SESIÓN */
+document.getElementById("iniciarSesion").addEventListener("click", async () => {
+  const email = document.getElementById("correo").value.trim();
+  const password = document.getElementById("contrasena").value;
+
+  if (!email || !password) {
+    mensajeAuth("Escribe tu correo y contraseña.");
+    return;
+  }
+
+  mensajeAuth("Iniciando sesión...");
+
+  const { data, error } = await supabaseClient.auth.signInWithPassword({
+    email: email,
+    password: password
+  });
+
+  if (error) {
+    mensajeAuth("No se pudo iniciar sesión: " + error.message);
+    return;
+  }
+
+  usuarioActual = data.user;
+  await cargarFavoritos();
+  mensajeUsuario("Sesión iniciada correctamente.");
+});
+
+/* CERRAR SESIÓN */
+document.getElementById("cerrarSesion").addEventListener("click", async () => {
+  const { error } = await supabaseClient.auth.signOut();
+
+  if (error) {
+    mensajeUsuario("No se pudo cerrar sesión: " + error.message);
+    return;
+  }
+
+  usuarioActual = null;
+  favoritos = [];
+  actualizarInterfaz();
+  mensajeAuth("Has cerrado sesión.");
+});
+
+/* INICIAR CONEXIÓN */
+async function iniciarAplicacion() {
+  dibujarTemas();
+
+  if (!window.supabase) {
+    mensajeAuth("No se pudo cargar Supabase. Revisa tu conexión a internet.");
+    return;
+  }
+
+  supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+
+  const { data, error } = await supabaseClient.auth.getSession();
+
+  if (error) {
+    mensajeAuth("No se pudo revisar la sesión: " + error.message);
+    return;
+  }
+
+  usuarioActual = data.session ? data.session.user : null;
+  actualizarInterfaz();
+
+  if (usuarioActual) {
+    await cargarFavoritos();
+  }
+
+  supabaseClient.auth.onAuthStateChange((_event, session) => {
+    usuarioActual = session ? session.user : null;
+
+    if (usuarioActual) {
+      cargarFavoritos();
+    } else {
+      favoritos = [];
+      actualizarInterfaz();
+    }
+  });
+}
+
+iniciarAplicacion();
+</script>
+
+</body>
+</html>
